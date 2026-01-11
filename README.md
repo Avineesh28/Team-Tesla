@@ -1,91 +1,89 @@
-<p>	<h1 align="center"> Team Tesla 🏎️🔋</h1>
-	<h3 align="center"> Understanding Sales of Electric Vehicles </h3>
-</p>
+# Electric Vehicle Market Analysis Dashboard (Team Tesla)
 
-> J Component for Data Visualization (CSE3020)
+## Overview
 
-## Dependencies
- - Flex Dashboard
- - R Language
- 
- - R Packages:
-   - plotly
-   - Tidyverse
-   - ggplot2
-   - reshape2
-   - DT
+The **Electric Vehicle (EV) Market Analysis Dashboard** is an **RStudio-powered interactive data visualization project** designed to analyze and present electric vehicle market statistics in a **single, unified visual dashboard**. The dashboard provides **raw data exploration, interactive 3D maps, descriptive analytics, and market insights** to help users understand EV adoption trends and identify the most suitable electric vehicles available today.
 
+This project demonstrates strong proficiency in **data visualization, statistical analysis, dashboard development, and R-based analytics**, making it highly relevant for **data analyst, business analyst, and data science portfolios**.
 
-## Running
+---
 
+## Objectives
 
-Directions to install 
+- Analyze electric vehicle sales and market trends  
+- Provide an interactive and user-friendly data exploration interface  
+- Visualize EV market data using advanced charts and 3D maps  
+- Support data-driven insights into EV performance and adoption  
+- Identify optimal electric vehicles based on market data  
+
+---
+
+## Dashboard Features
+
+- **Interactive Data Visualization**  
+  Explore EV market data using dynamic charts, tables, and plots.
+
+- **3D Geospatial Maps**  
+  Visualize EV adoption and market distribution using interactive 3D maps.
+
+- **Raw Data Exploration**  
+  View and interact with underlying datasets directly within the dashboard.
+
+- **Market Insights & Descriptions**  
+  Embedded explanations and insights to guide interpretation of trends.
+
+- **Single Unified Dashboard**  
+  Consolidates multiple analytics views into one seamless interface.
+
+---
+
+## Tech Stack
+
+- **Programming Language:** R  
+- **Visualization Framework:** Flexdashboard  
+- **IDE:** RStudio  
+- **R Packages:**  
+  - plotly  
+  - tidyverse  
+  - ggplot2  
+  - reshape2  
+  - DT  
+
+---
+
+## Skills Demonstrated
+
+- Data Visualization and Storytelling  
+- Exploratory Data Analysis (EDA)  
+- Dashboard Development  
+- Statistical Analysis  
+- Geospatial Visualization  
+- Market Analysis  
+- R Programming  
+
+---
+
+## Project Workflow
+
+1. **Data Ingestion**  
+   - Imported and prepared EV market datasets in R.
+
+2. **Data Transformation**  
+   - Cleaned and reshaped data using tidyverse utilities.
+
+3. **Visualization Development**  
+   - Built interactive charts and tables using plotly and ggplot2.
+   - Integrated dynamic data tables using DT.
+
+4. **Dashboard Integration**  
+   - Combined all visual components using Flexdashboard.
+   - Enabled interactivity and seamless navigation.
+
+---
+
+## Installation & Execution
+
+### Clone Repository
 ```bash
-git clone https://github.com/VisheshBansal/Team-Tesla
+git clone <repository link>
 cd Team-Tesla
-```
-
-Directions to execute
-
-```R
-- Open in RStudio
-- Click on Knit
-```
-### Screenshots
-
-<p align="center">
-<img src = "img/Homepage.png" width="500" alt="Screenshot" />
-<img src = "img/ss2.png" width="500" alt="Screenshot2" />
-</p>
-
-## Contributors
-
-<table>
-	<tr align="center">
-		<td>
-		Vishesh Bansal
-		<p align="center">
-			<img src = "https://avatars.githubusercontent.com/u/22132836?s=460&u=08d3940b7ee0105037b88175319ba7f09f83b159&v=4" width="150" height="150" alt="Vishesh Bansal">
-		</p>
-			<p align="center">
-				<a href = "https://github.com/VisheshBansal">
-					<img src = "http://www.iconninja.com/files/241/825/211/round-collaboration-social-github-code-circle-network-icon.svg" width="36" height = "36" alt="GitHub"/>
-				</a>
-			</p>
-		</td><td>
-		Ishita Chauhan
-		<p align="center">
-			<img src = "https://avatars.githubusercontent.com/u/71628119?v=4" width="150" height="150" alt="Ishita Chauhan">
-		</p>
-			<p align="center">
-				<a href = "https://github.com/ishizzz">
-					<img src = "http://www.iconninja.com/files/241/825/211/round-collaboration-social-github-code-circle-network-icon.svg" width="36" height = "36" alt="GitHub"/>
-				</a>
-			</p>
-		</td><td>
-		Avineesh Sathyakumar
-		<p align="center">
-			<img src = "https://avatars.githubusercontent.com/u/79737929?v=4" width="150" height="150" alt="Avineesh">
-		</p>
-			<p align="center">
-				<a href = "https://github.com/Avineesh28">
-					<img src = "http://www.iconninja.com/files/241/825/211/round-collaboration-social-github-code-circle-network-icon.svg" width="36" height = "36" alt="GitHub"/>
-				</a>
-			</p>
-		</td><td>
-		Nikita Bisht
-		<p align="center">
-			<img src = "https://avatars.githubusercontent.com/u/71428128?s=460&u=08d3940b7ee0105037b88175319ba7f09f83b159&v=4" width="150" height="150" alt="Nikita Bisht">
-		</p>
-			<p align="center">
-				<a href = "https://github.com/NikitaBisht2605">
-					<img src = "http://www.iconninja.com/files/241/825/211/round-collaboration-social-github-code-circle-network-icon.svg" width="36" height = "36" alt="GitHub"/>
-				</a>
-			</p>
-		</td>
-	</tr>
-</table>
-
-<p align="center">
-	Made with :heart: by <a href="https://github.com/VisheshBansal">Team Tesla</a>
-</p>
